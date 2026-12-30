@@ -1,0 +1,11 @@
+layout_change,rows_read,result,last_good_file_untouched,reason
+No change (control),1000,published,,
+Price style renamed,1000,blocked,True,"No required field is empty (price: 1000 empty, currency: 1000 empty); Every price is in GBP (1000 rows not in GBP); Price on the list page equals price on the product page (1000 differ); Prices are not all the same (0 different prices)"
+Next-page link removed,20,blocked,True,"Row count matches the total the site states (20 rows, site states 1000); Share of products that vanished is believable (98.0%, limit 10%)"
+Product card renamed,0,blocked,True,"Row count matches the total the site states (0 rows, site states 1000)"
+Prices shown in euro,1000,blocked,True,Every price is in GBP (1000 rows not in GBP)
+Price text gains a word,1000,blocked,True,"No required field is empty (price: 1000 empty, currency: 1000 empty); Every price is in GBP (1000 rows not in GBP); Price on the list page equals price on the product page (1000 differ); Prices are not all the same (0 different prices)"
+Product code row renamed,1000,blocked,True,"No required field is empty (upc: 1000 empty); Share of prices that moved is believable (100.0%, limit 30%); Share of products that vanished is believable (100.0%, limit 10%)"
+Stock wording changed,1000,blocked,True,No required field is empty (stock: 1000 empty)
+Every price replaced by a placeholder,1000,blocked,True,"Prices are not all the same (1 different prices); Share of prices that moved is believable (100.0%, limit 30%)"
+Product pages show a price 10% higher than the list,1000,blocked,True,"Price on the list page equals price on the product page (1000 differ); Share of prices that moved is believable (100.0%, limit 30%)"

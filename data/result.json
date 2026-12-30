@@ -1,0 +1,19 @@
+{
+ "made": 109,
+ "found": 109,
+ "missed": 0,
+ "false_alerts": 0,
+ "products": 1000,
+ "categories": 50,
+ "min_price": 10.0,
+ "max_price": 59.99,
+ "repeated_titles": [
+  "The Star-Touched Queen"
+ ],
+ "layout_breaks": 9,
+ "layout_breaks_blocked": 9,
+ "second_live_crawl": {
+  "rows": 1000,
+  "alerts": 0
+ }
+}
