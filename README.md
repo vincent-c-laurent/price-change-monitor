@@ -30,4 +30,4 @@ Read the shop's terms and robots.txt first. Then rewrite `monitor/parse.py` and 
 
 It has no login, no way past bot protection and no browser. It also cannot see one wrong price that is shown the same way on both pages.
 
-Sample project, not client work. Built with AI agents. [Interactive version](https://vincent-laurent.cv/work/price-monitor/)
+Sample project, not client work. [Interactive version](https://vincent-laurent.cv/work/price-monitor/)
